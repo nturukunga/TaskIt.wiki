@@ -51,8 +51,8 @@ Welcome to the TaskIt wiki!
 ## 📈 Project Health
 | Metric | Status | Last Updated |
 |--------|--------|--------------|
-| **Release Stability** | ![Stability](https://img.shields.io/badge/stability-alpha-orange) | 2024-02-20 |
-| **Test Coverage** | ![Coverage](https://img.shields.io/badge/coverage-78%25-yellowgreen) | 2024-02-20 |
+| **Release Stability** | ![Stability](https://img.shields.io/badge/stability-alpha-orange) | 2025-04-04 |
+| **Test Coverage** | ![Coverage](https://img.shields.io/badge/coverage-78%25-yellowgreen) | 2024-04-06 |
 | **Open Issues** | ![Issues](https://img.shields.io/github/issues/nturukunga/TaskIt) | Live |
 
 ---
